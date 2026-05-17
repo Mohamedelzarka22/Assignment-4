@@ -1,0 +1,105 @@
+@media screen and (min-width:576px) {
+    .sm-w100 {
+    width:100% ;
+   } 
+   .sm-w50 {
+    width:50%;
+   } 
+   .sm-w33 {
+    width:33.33%;
+   } 
+   .sm-25 {
+    width:25%;
+   } 
+   .sm-20 {
+    width:20%;
+   } 
+   .sm-w16 {
+    width:16.66%;
+   } 
+    
+}
+@media screen and (min-width:768px)  {
+  .md-w100 {
+    width:100% ;
+   } 
+   .md-w50 {
+    width:50%;
+   } 
+   .md-w33 {
+    width:33.33%;
+   } 
+   .md-25 {
+    width:25%;
+   } 
+   .md-20 {
+    width:20%;
+   } 
+   .md-w16 {
+    width:16.66%;
+   } 
+}
+@media screen and (min-width:992px) {
+   .lg-w100 {
+    width:100% ;
+   } 
+   .lg-w50 {
+    width:50%;
+   } 
+   .lg-w33 {
+    width:33.33%;
+   } 
+   .lg-25 {
+    width:25%;
+   } 
+   .lg-20 {
+    width:20%;
+   } 
+   .lg-w16 {
+    width:16.66%;
+   } 
+   
+}
+@media screen and (min-width:1200px) {
+  
+    .xl-w100 {
+    width:100% ;
+   } 
+   .xl-w50 {
+    width:50%;
+   } 
+   .xl-w33 {
+    width:33.33%;
+   } 
+   .xl-25 {
+    width:25%;
+   } 
+   .xl-20 {
+    width:20%;
+   } 
+   .xl-w16 {
+    width:16.66%;
+   } 
+    
+}
+@media screen and (min-width:1400px){
+   .xxl-w100 {
+    width:100% ;
+   } 
+   .xxl-w50 {
+    width:50%;
+   } 
+   .xxl-w33 {
+    width:33.33%;
+   } 
+   .xxl-25 {
+    width:25%;
+   } 
+   .xxl-20 {
+    width:20%;
+   } 
+   .xxl-w16 {
+    width:16.66%;
+   } 
+    
+}
